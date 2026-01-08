@@ -1,0 +1,8 @@
+Package: sports-meet-scoring
+Version: 1.0.1
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Rahul M Raju <rahul@example.com>
+Description: Sports Meet Scoring Application
+ A professional scoring and management software for sports meets.

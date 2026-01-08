@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0.0
+Type=Application
+Name=Sports Meet Scoring
+Comment=Professional Sports Meet Scoring Software
+Exec=/usr/bin/sports_meet_scoring
+Icon=sports_meet_scoring
+Terminal=false
+Categories=Utility;

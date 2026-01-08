@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "660950472934",
+    "project_id": "athletic-fiesta-2026",
+    "storage_bucket": "athletic-fiesta-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:660950472934:android:96d22b1b73733c16ad4327",
+        "android_client_info": {
+          "package_name": "com.example.sports_meet_scoring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaqfVuE5d3X6kTlg4PZ31_MLUHUE7HSBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
